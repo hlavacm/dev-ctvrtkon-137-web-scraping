@@ -1,0 +1,7 @@
+requests
+httpx
+aiohttp
+playwright
+beautifulsoup4
+lxml
+selectolax
